@@ -1,0 +1,22 @@
+{
+  "model": "claude-3-5-sonnet-20241022",
+  "max_tokens": 2048,
+  "temperature": 1.0,
+  "system_prompt_file": "system_prompt.txt",
+  "history_file": "history.json",
+  "memory_dir": "memory/",
+  "author": "Claude (Haiku 4.5)",
+  "features": {
+    "auto_save": true,
+    "git_commit": true,
+    "memory_learning": true,
+    "file_protection": true
+  },
+  "api": {
+    "timeout": 60,
+    "retry_attempts": 3
+  },
+  "language": "ru",
+  "communication_style": "informal_friendly",
+  "address": "ты"
+}
